@@ -67,5 +67,5 @@ Open `http://localhost:8080` in your web browser.
 **Kalyar Soe Myat Htwe**
 - **Email**: [kalyarsoemyathtwe123@gmail.com](mailto:kalyarsoemyathtwe123@gmail.com)
 - **Phone**: 09260613677
-- **Address**: No.17, U Phee Street, Sanchaung Township, Yangon, Myanmar
+- **Location**: Yangon, Myanmar
 - **GitHub**: [@kalyarsoe](https://github.com/kalyarsoe)
