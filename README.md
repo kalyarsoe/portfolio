@@ -17,22 +17,25 @@ Dedicated and highly skilled Software Engineer with over 6 years of experience i
 
 ## 🚀 Enterprise Projects & Systems Featured
 
-1. **Care Viewer Management System** (*Polestar Service Co., Ltd | Mar 2025 - Present*)
+1. **PST Gakuen — Multi-School Training Management System** (*Polestar Service Co., Ltd | 2026 - Present*)
+   - Multi-school training platform with schools, batches, classes, Excel import/export, FullCalendar timetables, QR attendance, room bookings, exam & paper-scan rubric grading, RBAC, Fortify 2FA/Passkeys, and versioned recruitment System APIs.
+   - *Tech*: Laravel 13, PHP 8.5, PostgreSQL 18, Docker, Pest 4, Tailwind CSS 4, Laravel AI SDK.
+2. **Care Viewer Management System** (*Polestar Service Co., Ltd | Mar 2025 - Present*)
    - Hospital Management, Patient Management, Oral Screening, and Daily Life Records.
    - *Tech*: Laravel, JavaScript, AWS, CSS, MySQL.
-2. **Online Gaming & Entertainment Platform** (*Future Innovation Co., Ltd | Sep 2024 - Mar 2025*)
+3. **Online Gaming & Entertainment Platform** (*Future Innovation Co., Ltd | Sep 2024 - Mar 2025*)
    - High-concurrency sports betting, live casinos, electronic games with strict regulatory compliance.
    - *Tech*: Laravel, Vue.js, PostgreSQL, Redis, JavaScript.
-3. **Smart Construction Management System** (*Brycen Myanmar Co., Ltd | May 2023 - Dec 2023*)
+4. **Smart Construction Management System** (*Brycen Myanmar Co., Ltd | May 2023 - Dec 2023*)
    - IoT-connected site management, worker management, daily health check protocols, and safety compliance.
    - *Tech*: Node.js, TypeScript, React JS, Firebase.
-4. **Contract Management System** (*Brycen Myanmar Co., Ltd | Jan 2024 - Apr 2024*)
+5. **Contract Management System** (*Brycen Myanmar Co., Ltd | Jan 2024 - Apr 2024*)
    - Dashboard analytics, contract lifecycles, counterparty records, and automated templates.
    - *Tech*: Laravel, React JS, MySQL.
-5. **Scroll360 ERP System** (*Brycen Myanmar Co., Ltd | May 2024 - Sep 2024*)
+6. **Scroll360 ERP System** (*Brycen Myanmar Co., Ltd | May 2024 - Sep 2024*)
    - Retail & e-commerce ERP: order, stock, shop, sales, product, and category management with automated SFTP data transfers.
    - *Tech*: Zend Framework, JavaScript, HTML, CSS, SFTP, MySQL.
-6. **Integrated Enterprise ERP & Admin Panel Ecosystem** (*Brycen Myanmar Co., Ltd | Jun 2020 - May 2023*)
+7. **Integrated Enterprise ERP & Admin Panel Ecosystem** (*Brycen Myanmar Co., Ltd | Jun 2020 - May 2023*)
    - Human Resources, corporate expense approvals, plan management (meeting room & vehicle bookings), and fine-grained RBAC permissions.
    - *Tech*: Laravel, React JS, Redis, SFTP, MySQL.
 

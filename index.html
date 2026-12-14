@@ -212,7 +212,7 @@
             <span class="text-xs sm:text-sm text-slate-400 font-medium">Years Experience</span>
           </div>
           <div class="glass-card p-5 rounded-2xl text-center">
-            <span class="block text-3xl sm:text-4xl font-extrabold font-heading text-cyan-400 mb-1">9+</span>
+            <span class="block text-3xl sm:text-4xl font-extrabold font-heading text-cyan-400 mb-1">10+</span>
             <span class="text-xs sm:text-sm text-slate-400 font-medium">Enterprise Systems</span>
           </div>
           <div class="glass-card p-5 rounded-2xl text-center">
@@ -407,13 +407,15 @@
             </div>
 
             <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-indigo-300 text-xs font-mono border border-indigo-500/20">Laravel</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-indigo-300 text-xs font-mono border border-indigo-500/20">Laravel 13</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-indigo-300 text-xs font-mono border border-indigo-500/20">CakePHP</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-indigo-300 text-xs font-mono border border-indigo-500/20">Zend Framework</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-cyan-300 text-xs font-mono border border-cyan-500/20">Node.js</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-cyan-300 text-xs font-mono border border-cyan-500/20">TypeScript</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-emerald-300 text-xs font-mono border border-emerald-500/20">Laravel AI SDK</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-emerald-300 text-xs font-mono border border-emerald-500/20">Pest 4</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-slate-300 text-xs font-mono border border-slate-700">RESTful APIs</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-slate-300 text-xs font-mono border border-slate-700">MVC Architecture</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-800/90 text-slate-300 text-xs font-mono border border-slate-700">MVC &amp; Service Layer</span>
             </div>
           </div>
 
@@ -567,7 +569,7 @@
         <!-- Filter Buttons -->
         <div class="flex flex-wrap items-center justify-center gap-2 mb-12">
           <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-indigo-600 text-white transition-all shadow-sm">
-            All Systems (6)
+            All Systems (7)
           </button>
           <button type="button" data-filter="php" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slate-800 text-slate-300 hover:text-white transition-all">
             PHP & Laravel
@@ -582,7 +584,57 @@
 
         <!-- Projects Grid -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          
+
+          <!-- Project 0: PST Gakuen Training Management System (Current Project) -->
+          <div class="project-card glass-card rounded-2xl overflow-hidden border border-emerald-500/30 flex flex-col justify-between" data-category="php">
+            <div class="p-6">
+              <div class="flex items-center justify-between gap-4 mb-3">
+                <span class="px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                  Polestar Service
+                </span>
+                <span class="text-xs text-emerald-400 font-mono font-semibold">2026 - Present</span>
+              </div>
+
+              <h3 class="font-heading font-bold text-xl text-white mb-2 hover:text-indigo-400 transition-colors">
+                PST Gakuen Training System
+              </h3>
+
+              <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                Multi-school training management platform covering Schools, Batches, Classes, Students/Teachers, QR Attendance, Room Bookings, Interactive Timetables, and Exam/Paper-Scan Grading.
+              </p>
+
+              <!-- Feature bullets -->
+              <ul class="space-y-1.5 text-xs text-slate-400 mb-5 font-sans">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+                  <span>Multi-school RBAC, Fortify 2FA/Passkeys &amp; System APIs</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+                  <span>Exams, rubric grading, QR attendance &amp; PDF exports</span>
+                </li>
+              </ul>
+
+              <!-- Tech tags -->
+              <div class="flex flex-wrap gap-1.5 mb-4">
+                <span class="px-2 py-0.5 text-xs font-mono rounded bg-slate-800 text-indigo-300">Laravel 13</span>
+                <span class="px-2 py-0.5 text-xs font-mono rounded bg-slate-800 text-cyan-300">PostgreSQL 18</span>
+                <span class="px-2 py-0.5 text-xs font-mono rounded bg-slate-800 text-emerald-300">Docker</span>
+                <span class="px-2 py-0.5 text-xs font-mono rounded bg-slate-800 text-amber-300">Pest 4</span>
+                <span class="px-2 py-0.5 text-xs font-mono rounded bg-slate-800 text-slate-300">Laravel AI SDK</span>
+              </div>
+            </div>
+
+            <!-- Card Bottom Actions -->
+            <div class="p-6 pt-0 flex items-center justify-between border-t border-slate-800/80 mt-auto">
+              <button type="button" data-project="pst-gakuen" class="open-project-modal inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
+                <span>View Details</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+              <span class="text-xs text-emerald-400 font-mono">Current Project</span>
+            </div>
+          </div>
+
           <!-- Project 1: Care Viewer Management System -->
           <div class="project-card glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between" data-category="php">
             <div class="p-6">
@@ -915,13 +967,19 @@
                 <h3 class="font-heading font-bold text-lg text-white">Senior Full Stack Developer</h3>
                 <span class="text-xs font-mono px-2.5 py-1 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Polestar Service Co., Ltd | Yangon</span>
               </div>
-              <p class="text-xs font-mono text-cyan-400 mb-3">Care Viewer Management System (Laravel, JavaScript, AWS, CSS, MySQL)</p>
+              <p class="text-xs font-mono text-emerald-400 mb-2">PST Gakuen — Multi-School Training Management System (Laravel 13, PHP 8.5, PostgreSQL 18, Docker, Pest 4, Tailwind CSS 4, Laravel AI SDK)</p>
               <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                Leading the engineering of hospital management modules, patient profiles, oral & nutritional screening evaluations, and daily life records for healthcare facility operations.
+                Architecting and building a multi-school training ecosystem featuring multi-tenant school scoping, Spatie RBAC, Fortify 2FA/Passkey security, versioned System APIs for recruitment integration, FullCalendar timetables, QR attendance, room bookings, exam &amp; paper-scan rubric grading, Excel import/export, and PDF generation.
+              </p>
+              <p class="text-xs font-mono text-cyan-400 mb-2">Care Viewer Management System (Laravel, JavaScript, AWS, CSS, MySQL)</p>
+              <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                Leading the engineering of hospital management modules, patient profiles, oral &amp; nutritional screening evaluations, and daily life records for healthcare facility operations.
               </p>
               <div class="flex flex-wrap gap-1.5">
-                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">Laravel</span>
-                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">JavaScript</span>
+                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">Laravel 13</span>
+                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">PostgreSQL 18</span>
+                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">Docker</span>
+                <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">Pest 4</span>
                 <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">AWS</span>
                 <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">MySQL</span>
               </div>

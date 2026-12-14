@@ -174,6 +174,28 @@ function initTypewriter() {
  * 6. Projects Data & Interactive Modal (From Official CV)
  * -------------------------------------------------------------------------- */
 const projectData = {
+  'pst-gakuen': {
+    title: 'PST Gakuen — Multi-School Training Management System',
+    company: 'Polestar Service Co., Ltd | Yangon',
+    category: 'EdTech & Enterprise SaaS',
+    period: '2026 - Present',
+    role: 'Senior Full Stack Developer',
+    overview: 'A modern multi-school training management platform built on Laravel 13, PHP 8.5, and PostgreSQL 18. Unifies school administration, student/teacher enrollment, interactive timetables, room bookings, QR attendance, exam & paper-scan rubric grading, and recruitment system API integration.',
+    challenges: [
+      'Engineered multi-tenant school-scoped middleware, Spatie role-based access control (RBAC), and Fortify 2FA/Passkey authentication for secure multi-campus administration.',
+      'Architected 25+ modular domain services (Service Layer Pattern) alongside versioned JSON APIs (/api/v1/system) with API key authentication for external recruitment integration.',
+      'Delivered automated Docker Compose development/CI environments (PHP 8.5, PostgreSQL 18, Node 22) backed by Pest 4 automated testing and Laravel AI SDK integration.'
+    ],
+    features: [
+      'Multi-school, batch, training type, class enrollment, and student/teacher bulk Excel import/export',
+      'Interactive FullCalendar timetables, room availability & booking engine, school events, and public holidays',
+      'Exam creation, question banks, Kaiwa rubric grading templates, paper exam scan import, and mPDF/Spatie PDF generation',
+      'Student portal with digital student ID cards, QR/barcode attendance tracking (ZXing), visitor logs, and notifications'
+    ],
+    techStack: ['Laravel 13', 'PHP 8.5', 'PostgreSQL 18', 'Docker', 'Pest 4', 'Tailwind CSS 4', 'FullCalendar', 'Laravel AI SDK'],
+    githubUrl: null,
+    liveUrl: null
+  },
   careviewer: {
     title: 'Care Viewer Management System',
     company: 'Polestar Service Co., Ltd | Yangon',
